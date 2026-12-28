@@ -1,4 +1,5 @@
-streamlit
+streamlit>=1.50
 numpy
-scikit-learn
 pandas
+scikit-learn==1.7.2
+plotly
